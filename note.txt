@@ -1,0 +1,24 @@
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+pip install web3 py-solc-x streamlit qrcode[pil]
+
+
+
+
+we have to run 'ganache' first -> new workspace -> Accounts & keys -> Start -> 
+-> copy key for the index 0
+
+then paste the key in these files
+backend.blockchain.py, backend/config.py, backend/deploy.py
+in place of private_key
+
+then run 
+
+python backend/deploy.py
+Contract deployed at: 0x02B3AC597b723c776c471dDb1389f24eA3f8b67a
+
+streamlit run frontend/app.py
